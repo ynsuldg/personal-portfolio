@@ -78,7 +78,7 @@ const translations = {
         "Cover letter": "Personligt brev",
         "Contact": "Kontakt",
 
-        portfolioLastUpdated: "Senast uppdaterad: 26 november 2026",
+        portfolioLastUpdated: "Senast uppdaterad: 15 december 2026",
 
         "Java Developer Student": "Studerande till Javautvecklare",
         "Hi, my name is": "Hej, jag heter",
@@ -131,6 +131,22 @@ const translations = {
         "School Projects": "Skolprojekt",
 
         "Football Club Platform": "Football Club Platform",
+
+        productManagementPlatformLastUpdated: "Senast uppdaterad: 15 december 2026",
+
+        "Full-stack platform where companies collect feedback on their products, plan development and releases, and keep track of recurring costs. Users can report bugs, send support requests and suggest new features.":
+            "Fullstackplattform där företag samlar in feedback på sina produkter, planerar utveckling och releaser samt håller koll på återkommande kostnader. Användare kan rapportera buggar, skicka supportärenden och föreslå nya funktioner.",
+
+        "Built with a Spring Boot REST API and a Vue frontend. The product API is in place with validation and integration tests, while issue tracking, project and task management with release planning, and an overview of subscriptions such as hosting, domains and development tools are planned.":
+            "Byggd med ett REST API i Spring Boot och en frontend i Vue. Produkt-API:t är på plats med validering och integrationstester, medan ärendehantering, projekt- och uppgiftshantering med releaseplanering samt en översikt över prenumerationer som hosting, domäner och utvecklingsverktyg är planerade.",
+
+        smartDocumentManagerLastUpdated: "Senast uppdaterad: 11 december 2026",
+
+        "Web application for storing important documents and getting reminders before deadlines such as passport expiry, insurance renewals and contract notice dates. Each document can have an optional attachment and several deadlines.":
+            "Webbapplikation för att lagra viktiga dokument och få påminnelser inför deadlines som passets utgångsdatum, förnyelse av försäkringar och uppsägningstider för avtal. Varje dokument kan ha en valfri bilaga och flera deadlines.",
+
+        "Built with Spring Boot, Thymeleaf and PostgreSQL, with the database schema managed by Flyway. Registration with server-side validation, BCrypt password hashing and CSRF protection is in place. Login, document management, automatic reminders and paid plans with shared documents for businesses are planned.":
+            "Byggd med Spring Boot, Thymeleaf och PostgreSQL, där databasschemat hanteras med Flyway. Registrering med validering på serversidan, lösenordshashning med BCrypt och CSRF-skydd är på plats. Inloggning, dokumenthantering, automatiska påminnelser och betalplaner med delade dokument för företag är planerade.",
 
         footballClubPlatformLastUpdated: "Senast uppdaterad: 26 oktober 2026",
 
