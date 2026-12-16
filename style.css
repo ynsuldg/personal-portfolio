@@ -1396,3 +1396,15 @@ h3 {
     padding-top: var(--card-padding);
     border-top: 1px solid var(--border);
 }
+
+.construction-icon {
+    width: 1.1em;
+    height: 1.1em;
+    margin-left: 0.35rem;
+    vertical-align: -0.15em;
+    fill: none;
+    stroke: var(--stock-warning);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}

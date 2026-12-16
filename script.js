@@ -537,10 +537,6 @@ const translations = {
     }
 };
 
-/*
- * Statustaggar för projektkorten. Lägg till data-project-status="live",
- * "paused", "offline" eller "not-deployed" på en .project-live-status i HTML.
- */
 const projectStatuses = {
     live: "Live",
     paused: "Paused",
@@ -564,13 +560,6 @@ document.querySelectorAll("[data-project-status]").forEach((tag) => {
     tag.replaceChildren(dot, label);
 });
 
-/*
- * Länkknappar för projektkorten. Lägg till data-live-url och/eller
- * data-repo-url på en .project-actions i HTML. Webbplatsknappen är
- * inaktiverad när länken saknas eller kortets status inte är "live".
- * Privata produkter som inte har lanserats får data-launch, som ger en
- * inaktiverad "Available at launch" i stället för webbplatsknappen.
- */
 function createProjectButtonIcon(label) {
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.classList.add("project-action-icon");
@@ -612,7 +601,6 @@ function createProjectButton(label, variant, url) {
     return button;
 }
 
-// Inaktiverad menyknapp för kort med flera tjänster som inte är live.
 function createDisabledMenu(label) {
     const menu = document.createElement("span");
     menu.className = "project-resource-menu disabled";
@@ -626,11 +614,6 @@ function createDisabledMenu(label) {
     return menu;
 }
 
-/*
- * Kort som inte är live visar webbplatsknappen inaktiverad, även utan
- * data-live-url. Kort med flera repon får knappen före sina menyer.
- * Knappar som redan står i .project-actions i HTML behålls efter de skapade.
- */
 document.querySelectorAll(".project-card").forEach((card) => {
     const actions = card.querySelector(".project-actions");
     const menus = card.querySelector(".project-resource-menus");
@@ -678,9 +661,6 @@ function collectTextNodes(root) {
             acceptNode(node) {
                 const parent = node.parentElement;
 
-                /*
-                 * Teknik-taggarna längst ner i projektkorten översätts inte.
-                 */
                 if (
                     !parent ||
                     ["SCRIPT", "STYLE"].includes(parent.tagName) ||
@@ -724,10 +704,6 @@ function setLanguage(lang) {
                 ? normalizeText(original)
                 : dictionary[key] || key;
 
-        /*
-         * "Education" används både som huvudrubrik och som sektionsetikett.
-         * Sektionsetiketten ska vara "Utbildningar" på svenska.
-         */
         if (
             lang === "sv" &&
             key === "Education" &&
