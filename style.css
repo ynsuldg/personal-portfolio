@@ -27,6 +27,7 @@
     --action-offset: 1.5rem;
     --title-description-gap: 0.4rem;
     --card-padding: 2rem;
+    --content-width: 1360px;
     --page-gutter: 1rem;
     --page-edge-gap: 6rem;
     --radius-control: 12px;
@@ -101,7 +102,7 @@ main {
 .navbar {
     position: relative;
     min-height: 76px;
-    padding: 0 max(var(--page-gutter), calc((100% - 1120px) / 2));
+    padding: 0 max(var(--page-gutter), calc((100% - var(--content-width)) / 2));
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -209,7 +210,7 @@ main {
 .nav-utilities {
     position: absolute;
     top: calc(100% + 0.5rem);
-    right: max(var(--page-gutter), calc((100% - 1120px) / 2));
+    right: max(var(--page-gutter), calc((100% - var(--content-width)) / 2));
     z-index: 1;
     display: flex;
     gap: var(--action-gap);
@@ -363,7 +364,7 @@ main {
 }
 
 .section {
-    width: min(1120px, calc(100% - var(--page-gutter) - var(--page-gutter)));
+    width: min(var(--content-width), calc(100% - var(--page-gutter) - var(--page-gutter)));
     margin: 0 auto;
     padding: 2.5rem 0 4rem;
 }
@@ -774,7 +775,6 @@ h3 {
     background: transparent;
 }
 
-/* Samma paustecken som badge-paused i Smart Price Tracker. */
 .project-live-status.paused .project-live-dot {
     display: inline-flex;
     align-items: center;
@@ -819,7 +819,6 @@ h3 {
     font-size: 0.9rem;
 }
 
-/* Kortare knapptext på mobil, där den långa inte får plats. */
 .label-short {
     display: none;
 }
@@ -904,7 +903,6 @@ h3 {
     stroke-linejoin: round;
 }
 
-/* Samma utseende som .btn.disabled. */
 .project-resource-menu.disabled .project-resource-summary {
     border-color: var(--border);
     background-color: var(--secondary-bg);
@@ -1116,7 +1114,6 @@ h3 {
     margin-top: 0.7rem;
 }
 
-/* Grupperad erfarenhet får samma avstånd som projektkorten. */
 .card-group .timeline {
     gap: 0;
 }
@@ -1125,7 +1122,6 @@ h3 {
     margin-bottom: var(--action-gap);
 }
 
-/* Pågående utbildning eller erfarenhet: samma glöd som .project-card:hover, men alltid på. */
 .current-card {
     border-color: color-mix(in srgb, var(--primary) 72%, var(--border));
     box-shadow: var(--shadow-md),
@@ -1133,7 +1129,6 @@ h3 {
                 0 0 22px color-mix(in srgb, var(--primary) 22%, transparent);
 }
 
-/* Kort med inaktuellt innehåll: samma röda glöd som felkorten i Smart Price Tracker. */
 .needs-update-card {
     position: relative;
     border-color: color-mix(in srgb, var(--danger) 72%, var(--border));
@@ -1142,7 +1137,6 @@ h3 {
                 0 0 22px color-mix(in srgb, var(--danger) 22%, transparent);
 }
 
-/* Röd etikett uppe till höger i kortet, samma ton som offline-statusen. */
 .update-badge {
     position: absolute;
     top: 1rem;
@@ -1204,16 +1198,11 @@ h3 {
     line-height: 1.7;
 }
 
-/*
- * Samma footer som i Football Club Platform och Smart Price Tracker.
- * Deras höjd styrs av länkkolumner med fyra rader. Med content-box läggs padding och
- * kant till på samma sätt som hos dem, så att höjden blir exakt densamma.
- */
 .footer {
     box-sizing: content-box;
     min-height: calc(4 * 0.95rem * 1.5 + 3 * 0.4rem);
     margin-top: 0;
-    padding: 2rem max(var(--page-gutter), calc((100% - 1120px) / 2));
+    padding: 2rem max(var(--page-gutter), calc((100% - var(--content-width)) / 2));
     border-top: 1px solid var(--border);
     background: var(--navbar-bg);
     color: var(--muted);
@@ -1300,7 +1289,6 @@ h3 {
     }
 }
 
-/* Hamburgermenyn tar över när alla länkar inte får plats på en rad, även på svenska. */
 @media (max-width: 1100px) {
     .mobile-menu-toggle {
         display: inline-flex;
