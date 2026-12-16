@@ -69,6 +69,7 @@ const translations = {
     sv: {
         "Yunus Uludag | Java Developer Student": "Yunus Uludag | Studerande till Javautvecklare",
 
+        "News": "Nyheter",
         "About me": "Om mig",
         "Education": "Utbildning",
         "Skills": "Kompetenser",
@@ -78,7 +79,7 @@ const translations = {
         "Cover letter": "Personligt brev",
         "Contact": "Kontakt",
 
-        portfolioLastUpdated: "Senast uppdaterad: 15 december 2026",
+        portfolioLastUpdated: "Senast uppdaterad: 16 december 2026",
 
         "Java Developer Student": "Studerande till Javautvecklare",
         "Hi, my name is": "Hej, jag heter",
@@ -88,6 +89,21 @@ const translations = {
 
         "View projects": "Se projekt",
         "Contact me": "Kontakta mig",
+
+        "Latest updates": "Senaste uppdateringarna",
+
+        "Two new private projects": "Två nya privata projekt",
+        "Smart Document Manager and Product Management Platform are now in development and have been added under Private Projects.":
+            "Smart Document Manager och Product Management Platform är nu under utveckling och har lagts till under Privata projekt.",
+
+        "Internship at PostNord": "LIA-praktik på PostNord",
+        "I have started my internship (LIA) as a Full Stack Developer Intern at PostNord.":
+            "Jag har börjat min LIA-praktik som Full Stack Developer-praktikant på PostNord.",
+
+        "Two courses completed": "Två kurser avklarade",
+        "I have completed the Web Application Development and Agile Development courses at IT-Högskolan.":
+            "Jag har avslutat kurserna Utveckling av webbapplikationer och Agil utveckling på IT-Högskolan.",
+
         "Profile": "Profil",
 
         "I am 33 years old, based in Stockholm and studying to become a Java developer. I am currently doing my internship (LIA) at PostNord, where I further develop my practical skills in programming and software development.":
@@ -132,7 +148,7 @@ const translations = {
 
         "Football Club Platform": "Football Club Platform",
 
-        productManagementPlatformLastUpdated: "Senast uppdaterad: 15 december 2026",
+        productManagementPlatformLastUpdated: "Senast uppdaterad: 16 december 2026",
 
         "Full-stack platform where companies collect feedback on their products, plan development and releases, and keep track of recurring costs. Users can report bugs, send support requests and suggest new features.":
             "Fullstackplattform där företag samlar in feedback på sina produkter, planerar utveckling och releaser samt håller koll på återkommande kostnader. Användare kan rapportera buggar, skicka supportärenden och föreslå nya funktioner.",
@@ -140,7 +156,7 @@ const translations = {
         "Built with a Spring Boot REST API and a Vue frontend. The product API is in place with validation and integration tests, while issue tracking, project and task management with release planning, and an overview of subscriptions such as hosting, domains and development tools are planned.":
             "Byggd med ett REST API i Spring Boot och en frontend i Vue. Produkt-API:t är på plats med validering och integrationstester, medan ärendehantering, projekt- och uppgiftshantering med releaseplanering samt en översikt över prenumerationer som hosting, domäner och utvecklingsverktyg är planerade.",
 
-        smartDocumentManagerLastUpdated: "Senast uppdaterad: 11 december 2026",
+        smartDocumentManagerLastUpdated: "Senast uppdaterad: 16 december 2026",
 
         "Web application for storing important documents and getting reminders before deadlines such as passport expiry, insurance renewals and contract notice dates. Each document can have an optional attachment and several deadlines.":
             "Webbapplikation för att lagra viktiga dokument och få påminnelser inför deadlines som passets utgångsdatum, förnyelse av försäkringar och uppsägningstider för avtal. Varje dokument kan ha en valfri bilaga och flera deadlines.",
